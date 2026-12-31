@@ -108,7 +108,7 @@ client.once(Events.ClientReady, async readyClient => {
 
     // Connection message
     try {
-        const channel = await readyClient.channels.fetch('1580284990296432673');
+        const channel = await readyClient.channels.fetch('1586810319961985167');
 
         if (!channel || !channel.isTextBased() || !channel.send) {
             console.error('Connection channel not found or is not text-based.');
